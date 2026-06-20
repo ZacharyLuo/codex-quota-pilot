@@ -1,0 +1,17 @@
+dist/
+outputs/
+work/
+*.zip
+*.sha256.txt
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Local runtime settings are stored outside the repo at:
+# %APPDATA%\CodexQuota\settings.json
+settings.json
+
+# Local protocol/schema exploration artifacts, not required to run the tool.
+work/schemas/
